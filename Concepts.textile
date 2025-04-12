@@ -8,10 +8,6 @@
     </style>
   </head>
   <body>
-    <h1>
-      Concepts
-    </h1>
-    <br/>
     <ul>
         <li>Persistence Layer
             <ul>
